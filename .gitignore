@@ -1,1 +1,8 @@
+venv/
+.venv/
 videos/
+videos_mega/
+videos_collage/
+videos_individuales/
+__pycache__/
+*.mp4videos/
